@@ -262,5 +262,5 @@
   <a href="https://stackoverflow.com/users/8329698/bruno-campos" target="_blank"><img src="images/stackoverflow.png" alt="Stack Overflow" width="30"></a>
   <a href="https://www.linkedin.com/in/brunocampos01" target="_blank"><img src="images/linkedin.png" alt="LinkedIn" width="30"></a>
   <a href="https://github.com/brunocampos01" target="_blank"><img src="images/github.png" alt="GitHub" width="30"></a>
-  <a href="https://profile.codersrank.io/user/brunocampos01" target="_blank"><img src="images/codersrank.png" alt="CodersRank" width="30"></a>
+  <a href="https://profile.codersrank.io/user/brunocampos01" target="_blank"><img src="images/icon_codersrank.png" alt="CodersRank" width="30"></a>
 </p>
